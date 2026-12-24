@@ -24,7 +24,8 @@
 
 (defsystem "engrave-protocol/tests"
   :depends-on ("engrave-protocol"
-               (:version "rove" "0.11.1")
+               (:version "rove" "0.15.1")
+               (:version "rove-fixtures" "0.1.2")
                (:version "canvas-protocol" "0.2.2"))
   :pathname "tests"
   :serial t
