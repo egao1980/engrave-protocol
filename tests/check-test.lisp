@@ -181,7 +181,8 @@
 (deftest check-timemap-kinds
   (ok (equal +timemap-issue-kinds+ '(:onset-order :unknown-event :event-count :off-before-on)))
   (ok (typep (signalled (lambda () (make-timemap-entry :onset (runtime -1)))) 'type-error))
-  (ok (typep (signalled (lambda () (make-timemap-entry :onset 0 :on (runtime "e-1")))) 'type-error)))
+  (ok (typep (signalled (lambda () (make-timemap-entry :onset 0 :on (runtime "e-1")))) 'type-error))
+  (ok (typep (signalled (lambda () (make-engraving-issue :id (runtime 1)))) 'type-error)))
 
 (deftest check-onset-order
   (let* ((s (fixture-score "sc0-satb"))

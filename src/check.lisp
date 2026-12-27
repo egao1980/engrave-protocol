@@ -79,7 +79,7 @@
   '(:onset-order :unknown-event :event-count :off-before-on)
   "CHECK-TIMEMAP issue kinds, in check order. Data.")
 
-(defstruct (engraving-issue (:constructor make-engraving-issue (&key kind id detail)))
+(value-protocol:define-checked-struct (engraving-issue (:constructor make-engraving-issue (&key kind id detail)))
   "One conformance problem (file header)."
   (kind nil :type (or null keyword) :read-only t)
   (id nil :type (or null string) :read-only t)

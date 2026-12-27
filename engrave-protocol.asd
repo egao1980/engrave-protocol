@@ -1,10 +1,11 @@
 (defsystem "engrave-protocol"
-  :version "0.1.0"
+  :version "0.1.1"
   :description "CLOS engraving protocol for cl-stack: scores to SVG pages with element id maps, timemaps and PDF, behind engine backends"
   :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "score-protocol" "0.2.0")
                (:version "music-theory" "0.5.0")
+               (:version "value-protocol" "0.3.1")
                "fset"
                (:version "xml-protocol" "0.1.0")
                (:version "xml-backend-native" "0.1.1"))
