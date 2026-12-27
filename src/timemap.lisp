@@ -58,7 +58,7 @@
 (defparameter +default-tempo+ (music-theory:make-tempo)
   "The tempo before the first tempo mark: a quarter note = 120.")
 
-(defstruct (timemap-entry (:constructor make-timemap-entry (&key onset on off tempo)))
+(value-protocol:define-checked-struct (timemap-entry (:constructor make-timemap-entry (&key onset on off tempo)))
   "One instant of a timemap (file header)."
   (onset 0 :type (real 0) :read-only t)
   (on '() :type list :read-only t)

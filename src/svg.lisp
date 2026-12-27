@@ -91,7 +91,7 @@
     (setf (stack-xml:xml-element-namespace-uri element) +svg-namespace+)
     element))
 
-(defstruct (svg-page (:constructor make-svg-page (&key number document systems)))
+(value-protocol:define-checked-struct (svg-page (:constructor make-svg-page (&key number document systems)))
   "One engraved page (file header)."
   (number 1 :type (integer 1) :read-only t)
   (document nil :read-only t)
